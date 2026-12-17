@@ -996,7 +996,7 @@
         <span class="c3">jujutsu shenanigans</span>
       </h1>
       <p class="hero-desc">
-        Tiktoker de 12 años. Temáticas, escondidas, retos y todo lo que
+        Creadora de contenido en TikTok. Temáticas, escondidas, retos y todo lo que
         puedas imaginar dentro de Jujutsu Shenanigans. Contenido divertido,
         caos puro y lives impredecibles.
       </p>
@@ -1131,8 +1131,8 @@
           <div class="stat-label">Limite de live diurno</div>
         </div>
         <div class="stat-card">
-          <div class="stat-num">12<span class="suf">años</span></div>
-          <div class="stat-label">Edad del tiktoker</div>
+          <div class="stat-num">∞<span class="suf"></span></div>
+          <div class="stat-label">Caos en los lives</div>
         </div>
       </div>
     </section>
@@ -1246,31 +1246,8 @@
     </div>
   </footer>
 
-  <!-- THREE.JS -->
-  <script src="./three_module_min.js" type="module" id="three-script"></script>
-
-  <script type="module">
-    /* ══════════════════════ GLOBE ══════════════════════ */
-    import { initGlobe } from './globe.js';
-    const globeBg = document.getElementById('globe-bg');
-    if (globeBg) {
-      const g = initGlobe(globeBg);
-      if (g && g.renderer) {
-        Object.assign(g.renderer.domElement.style, {
-          position: 'absolute', top: '0', left: '0',
-          width: '100%', height: '100%'
-        });
-        // Tono violeta para que combine
-        if (g.globe) g.globe.material.color.setHex(0x12053a);
-        if (g.wireframe) g.wireframe.material.color.setHex(0x4a1d96);
-        if (g.wireframe2) g.wireframe2.material.color.setHex(0x4a1d96);
-        if (g.atmosphere?.material?.uniforms?.atmosColor)
-          g.atmosphere.material.uniforms.atmosColor.value.setHex(0x7c3aed);
-        if (g.glow?.material?.uniforms?.glowColor)
-          g.glow.material.uniforms.glowColor.value.setHex(0xa855f7);
-      }
-    }
-  </script>
+  <!-- Globo 3D retirado: three_module_min.js y globe.js nunca se subieron al repo (daban 404).
+       El fondo #globe-bg queda vacío y la animación Matrix sigue funcionando. -->
 
   <script>
 
